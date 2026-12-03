@@ -24,9 +24,27 @@ function ContactLink({ index, label, href, action = "OPEN" }) {
 export default function HomePage() {
   const projects = [
     {
+      id: "oss-triage-agent",
+      title: "OSS Triage Agent",
+      tag: "FILE_01 // AI AGENTS",
+      year: "2026",
+      github: "https://github.com/techisat415/oss-triage-agent",
+      description: "Autonomous LLM agent matching developers to open-source GitHub issues and generating validated patch plans via agentic RAG.",
+      tech: ["Python", "FastAPI", "PostgreSQL", "pgvector", "Redis", "Docker"]
+    },
+    {
+      id: "financial-contagion-engine",
+      title: "Financial Contagion & Fraud Ring Engine",
+      tag: "FILE_02 // FINTECH",
+      year: "2026",
+      github: "https://github.com/techisat415/bitpol",
+      description: "Real-time AML graph traversal and dynamic risk scoring engine detecting money laundering cycles across 100M+ Ethereum records.",
+      tech: ["Go", "Redis", "PostgreSQL", "BigQuery", "Docker"]
+    },
+    {
       id: "collab-code-workspace",
       title: "Collaborative Code Workspace",
-      tag: "FILE_01 // DISTRIBUTED",
+      tag: "FILE_03 // CONCURRENT EDITING",
       year: "2026",
       github: "https://github.com/techisat415/collab-code-workspace",
       description: "Real-time collaborative workspace powered by CRDTs, resilient session management, and low-latency synchronization.",
@@ -35,7 +53,7 @@ export default function HomePage() {
     {
       id: "metro-route-planner",
       title: "Metro Route Planner",
-      tag: "FILE_02 // GRAPHS",
+      tag: "FILE_04 // GRAPHS",
       year: "2026",
       github: "https://github.com/techisat415/metro-routing",
       description: "Graph-powered metro navigation engine delivering optimal routes, fares, travel time, and distance instantly.",
@@ -44,7 +62,7 @@ export default function HomePage() {
     {
       id: "campus-utility-app",
       title: "Campus Utility App",
-      tag: "FILE_03 // MOBILE",
+      tag: "FILE_05 // MOBILE",
       year: "2026",
       github: "https://github.com/Radiation444/CollegeUtility",
       description: "Flutter application streamlining ride sharing, lost & found, and everyday campus services in one platform. ",
@@ -53,7 +71,7 @@ export default function HomePage() {
     {
       id: "polarization-simulator",
       title: "Polarization Simulator",
-      tag: "FILE_04 // SIMULATION",
+      tag: "FILE_06 // SIMULATION",
       year: "2025",
       github: "https://github.com/BadKarma6969/DSAP",
       description: "Interactive network simulation visualizing how polarized opinions evolve and communities emerge over time.",
